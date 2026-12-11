@@ -531,6 +531,7 @@ export const ptBR: Locale = {
   keyDrag: 'Arrastar',
   keyMiddleClick: 'Botão do meio',
   keyWheel: 'Roda',
+  keyTouchpad: 'Touchpad',
   shortcutNewNote: 'Nova nota',
   shortcutNewNoteDescription: 'Cria uma nota no centro da visualização.',
   shortcutAiContext: 'Contexto de IA',
@@ -594,6 +595,9 @@ export const ptBR: Locale = {
     'Sobre uma nota, inicia ou termina uma conexão; sobre uma seta, apaga-a; sobre o quadro, move-o.',
   shortcutZoom: 'Zoom',
   shortcutZoomDescription: 'Aproxima ou afasta a partir do ponteiro.',
+  shortcutTouchpad: 'Touchpad',
+  shortcutTouchpadDescription:
+    'Deslize dois dedos para mover o quadro; faça pinça para aproximar ou afastar.',
   news: 'Novidades',
   newsTitle: 'O que há de novo no Bruto',
   newsDescription: 'Cada recurso, no dia em que chega.',

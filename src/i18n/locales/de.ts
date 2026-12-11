@@ -536,6 +536,7 @@ export const de: Locale = {
   keyDrag: 'Ziehen',
   keyMiddleClick: 'Mittlere Maustaste',
   keyWheel: 'Mausrad',
+  keyTouchpad: 'Touchpad',
   shortcutNewNote: 'Neue Notiz',
   shortcutNewNoteDescription: 'Erstellt eine Notiz in der Mitte der Ansicht.',
   shortcutAiContext: 'KI-Kontext',
@@ -605,6 +606,9 @@ export const de: Locale = {
     'Auf einer Notiz beginnt oder beendet sie eine Verbindung; auf einem Pfeil löscht sie ihn; auf dem Board verschiebt sie es.',
   shortcutZoom: 'Zoom',
   shortcutZoomDescription: 'Zoomt rund um den Mauszeiger hinein oder heraus.',
+  shortcutTouchpad: 'Touchpad',
+  shortcutTouchpadDescription:
+    'Mit zwei Fingern verschiebst du das Board; zum Zoomen die Finger zusammenziehen.',
   news: 'Neuigkeiten',
   newsTitle: 'Neu in Bruto',
   newsDescription: 'Jede Funktion an dem Tag, an dem sie kommt.',

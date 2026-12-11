@@ -21,6 +21,48 @@ export interface NewsEntry {
  */
 export const NEWS: NewsEntry[] = [
   {
+    id: 'touchpad-gestures',
+    date: '2026-12-11',
+    text: {
+      es: {
+        title: 'El tablero entiende el touchpad',
+        body: 'Desliza **dos dedos** para mover el tablero en cualquier dirección y **pellizca** para acercar o alejar, suave y desde donde tengas los dedos. La rueda del ratón sigue haciendo zoom como siempre.',
+      },
+      en: {
+        title: 'The board understands your touchpad',
+        body: 'Slide **two fingers** to move the board in any direction and **pinch** to zoom in or out, smoothly and around your fingers. The mouse wheel still zooms as it always has.',
+      },
+      ca: {
+        title: 'El tauler entén el touchpad',
+        body: 'Llisca **dos dits** per moure el tauler en qualsevol direcció i **pessiga** per apropar o allunyar, suau i des d’on tinguis els dits. La roda del ratolí continua fent zoom com sempre.',
+      },
+      fr: {
+        title: 'Le tableau comprend votre pavé tactile',
+        body: 'Glissez **deux doigts** pour déplacer le tableau dans tous les sens et **pincez** pour zoomer ou dézoomer, en douceur et autour de vos doigts. La molette de la souris zoome toujours comme avant.',
+      },
+      de: {
+        title: 'Das Board versteht dein Touchpad',
+        body: 'Wische mit **zwei Fingern**, um das Board in jede Richtung zu verschieben, und **zieh die Finger zusammen**, um sanft rund um deine Finger zu zoomen. Das Mausrad zoomt weiter wie gewohnt.',
+      },
+      'pt-BR': {
+        title: 'O quadro entende o seu touchpad',
+        body: 'Deslize **dois dedos** para mover o quadro em qualquer direção e faça **pinça** para aproximar ou afastar, suave e a partir dos seus dedos. A roda do mouse continua dando zoom como sempre.',
+      },
+      ru: {
+        title: 'Доска понимает тачпад',
+        body: 'Ведите **двумя пальцами**, чтобы двигать доску в любую сторону, и **сводите или разводите** их, чтобы плавно менять масштаб вокруг пальцев. Колесо мыши масштабирует, как и раньше.',
+      },
+      ja: {
+        title: 'ボードがタッチパッドに対応',
+        body: '**2本指**でスライドするとボードをどの方向にも動かせ、**ピンチ**で指の位置を中心になめらかに拡大・縮小できます。マウスホイールはこれまでどおりズームします。',
+      },
+      zh: {
+        title: '看板支持触控板了',
+        body: '**双指**滑动可向任意方向移动看板,**双指捏合**可围绕手指位置平滑缩放。鼠标滚轮仍像以前一样缩放。',
+      },
+    },
+  },
+  {
     id: 'sync-between-computers',
     date: '2026-11-13',
     text: {

@@ -10,6 +10,7 @@ const SHARED_WORDS = new Set([
   // German says it as English does: "In PRE".
   'In {environment}',
   'Zoom',
+  'Touchpad',
   'Idea',
   'Obsidian',
   'Notion',

@@ -9,6 +9,7 @@ import { NoteCard, type NoteCardHandlers, type NoteFlash } from './NoteCard'
 import { noteRect, rectsOverlap, resizedWidth, type NoteSizes, type Rect } from './geometry'
 import type { BoardViewApi } from './useBoardView'
 import { useStableCallback } from '../ui/useStableCallback'
+import { createWheelReader } from './wheel'
 import type { ZoneState } from '../workspace/ghostZones'
 
 export interface BoardCallbacks {
@@ -102,19 +103,30 @@ export function Board(props: BoardProps) {
   }
 
   // Wheel zoom needs a non-passive listener to stop the page from zooming too.
-  const { zoomAround } = view
+  // The touchpad sends its gestures as wheel events: two fingers pan, a pinch zooms.
+  const { zoomAround, panBy } = view
 
   useEffect(() => {
     const canvas = canvasRef.current
 
     if (!canvas) return
 
+    const readWheel = createWheelReader()
+
     const onWheel = (event: WheelEvent) => {
       event.preventDefault()
 
+      const intent = readWheel(event)
+
+      if (intent.kind === 'pan') {
+        panBy(intent.dx, intent.dy)
+
+        return
+      }
+
       const rect = canvas.getBoundingClientRect()
 
-      zoomAround(event.deltaY < 0 ? 1.1 : 1 / 1.1, {
+      zoomAround(intent.factor, {
         x: event.clientX - rect.left,
         y: event.clientY - rect.top,
       })
@@ -123,7 +135,7 @@ export function Board(props: BoardProps) {
     canvas.addEventListener('wheel', onWheel, { passive: false })
 
     return () => canvas.removeEventListener('wheel', onWheel)
-  }, [canvasRef, zoomAround])
+  }, [canvasRef, zoomAround, panBy])
 
   const connectVia = useStableCallback((id: string) => {
     const current = latest.current

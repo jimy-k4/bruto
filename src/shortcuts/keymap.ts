@@ -242,6 +242,11 @@ export const SHORTCUTS: ShortcutDefinition[] = [
     title: 'shortcutZoom',
     description: 'shortcutZoomDescription',
   },
+  {
+    keys: [{ label: 'keyTouchpad' }],
+    title: 'shortcutTouchpad',
+    description: 'shortcutTouchpadDescription',
+  },
 ]
 
 /**
